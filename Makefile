@@ -6,7 +6,7 @@
 #    By: lyanga <lyanga@student.42singapore.sg>     +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/08/05 21:24:54 by lyanga            #+#    #+#              #
-#    Updated: 2025/08/06 01:38:28 by lyanga           ###   ########.fr        #
+#    Updated: 2025/09/23 06:39:59 by lyanga           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -52,7 +52,8 @@ LIBFT_SRCS	=	ft_isalpha.c ft_isdigit.c ft_isalnum.c ft_isascii.c ft_isprint.c \
 				ft_strmapi.c ft_striteri.c \
 				ft_putchar_fd.c ft_putstr_fd.c ft_putendl_fd.c ft_putnbr_fd.c \
 				ft_strrev.c ft_ilen.c ft_uilen_base.c ft_uitoa.c ft_uitoa_base.c ft_isspace.c ft_abs.c ft_ptoa.c \
-				ft_lstnew.c ft_lstadd_front.c ft_lstsize.c ft_lstlast.c ft_lstadd_back.c ft_lstdelone.c ft_lstclear.c ft_lstiter.c ft_lstmap.c
+				ft_lstnew.c ft_lstadd_front.c ft_lstsize.c ft_lstlast.c ft_lstadd_back.c ft_lstdelone.c ft_lstclear.c ft_lstiter.c ft_lstmap.c \
+				ft_atol.c
 SRCS_LIBFT	=	$(addprefix $(DIR_LIBFT), $(LIBFT_SRCS))
 OBJS_LIBFT	=	$(addprefix $(DIR_OBJS), $(LIBFT_SRCS:.c=.o))
 
