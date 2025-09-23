@@ -6,15 +6,15 @@
 /*   By: lyanga <lyanga@student.42singapore.sg>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/06/04 21:02:09 by lyanga            #+#    #+#             */
-/*   Updated: 2025/08/05 23:14:01 by lyanga           ###   ########.fr       */
+/*   Updated: 2025/09/23 09:16:55 by lyanga           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#ifndef GET_NEXT_LINE_H
-# define GET_NEXT_LINE_H
+#ifndef FT_GNL_H
+# define FT_GNL_H
 
 // libft.h for utils, and also for malloc() and free()
-#include "libft.h"
+# include "libft.h"
 
 // default BUFFER_SIZE val if it's not defined at compile
 # ifndef BUFFER_SIZE
