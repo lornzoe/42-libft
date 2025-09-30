@@ -6,7 +6,7 @@
 /*   By: lyanga <lyanga@student.42singapore.sg>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/05/06 15:36:51 by lyanga            #+#    #+#             */
-/*   Updated: 2025/05/10 19:39:31 by lyanga           ###   ########.fr       */
+/*   Updated: 2025/10/01 03:15:44 by lyanga           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -88,5 +88,6 @@ char	**ft_split(char const *s, char c)
 		if (*s)
 			s++;
 	}
+	*temp = NULL;
 	return (words);
 }
