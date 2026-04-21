@@ -6,7 +6,7 @@
 /*   By: lyanga <lyanga@student.42singapore.sg>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/06/04 20:57:02 by lyanga            #+#    #+#             */
-/*   Updated: 2025/08/05 23:13:55 by lyanga           ###   ########.fr       */
+/*   Updated: 2026/04/22 06:28:33 by lyanga           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -92,7 +92,8 @@ char	*ft_gnl(int fd)
 	if (fd < 0 || fd >= FD_LIMIT || BUFFER_SIZE <= 0)
 		return (NULL);
 	line = NULL;
-	if (ft_strlen(buffer[fd]) != 0 && get_initial_line(&line, buffer[fd]))
+	if (buffer[fd] && ft_strlen(buffer[fd]) != 0
+		&& get_initial_line(&line, buffer[fd]))
 		return (line);
 	while (read_constrain_buffer(fd, &buffer[fd], &readval) > 0)
 	{
