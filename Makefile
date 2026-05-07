@@ -6,7 +6,7 @@
 #    By: lyanga <lyanga@student.42singapore.sg>     +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/08/05 21:24:54 by lyanga            #+#    #+#              #
-#    Updated: 2025/09/23 06:39:59 by lyanga           ###   ########.fr        #
+#    Updated: 2026/05/07 09:22:51 by lyanga           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -64,7 +64,7 @@ PRINTF_SRCS =	ft_printf.c ft_printf_vars.c ft_printf_getpaddedstr.c ft_printf_ge
 SRCS_PRINTF	=	$(addprefix $(DIR_PRINTF), $(PRINTF_SRCS))
 OBJS_PRINTF	=	$(addprefix $(DIR_OBJS), $(PRINTF_SRCS:.c=.o))
 
-GNL_SRCS	=	ft_gnl.c
+GNL_SRCS	=	ft_gnl.c ft_gnl_mandatory.c
 SRCS_GNL	=	$(addprefix $(DIR_GNL), $(GNL_SRCS))
 OBJS_GNL	=	$(addprefix $(DIR_OBJS), $(GNL_SRCS:.c=.o))
 

@@ -6,7 +6,7 @@
 /*   By: lyanga <lyanga@student.42singapore.sg>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/06/04 21:02:09 by lyanga            #+#    #+#             */
-/*   Updated: 2025/09/23 09:16:55 by lyanga           ###   ########.fr       */
+/*   Updated: 2026/05/07 09:18:40 by lyanga           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,5 +25,6 @@
 # endif
 
 char	*ft_gnl(int fd);
+char	*ft_gnl_mandatory(int fd);
 
 #endif
