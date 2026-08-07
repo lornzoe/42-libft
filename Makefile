@@ -6,7 +6,7 @@
 #    By: lyanga <lyanga@student.42singapore.sg>     +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2025/08/05 21:24:54 by lyanga            #+#    #+#              #
-#    Updated: 2026/05/07 09:22:51 by lyanga           ###   ########.fr        #
+#    Updated: 2026/08/07 17:05:09 by lyanga           ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -32,7 +32,8 @@ endif
 DIR_HEADERS	=	headers/
 DIR_OBJS	=	objs/
 
-DIR_LIBFT	=	ft_libft/
+DIR_LIBFT	=	libft/
+DIR_LIBFTEX =	libft_ext/
 DIR_PRINTF	=	ft_printf/
 DIR_GNL		=	ft_gnl/
 
