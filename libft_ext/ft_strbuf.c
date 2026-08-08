@@ -6,11 +6,13 @@
 /*   By: lyanga <lyanga@student.42singapore.sg>     +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/08/07 16:52:11 by lyanga            #+#    #+#             */
-/*   Updated: 2026/08/07 19:58:37 by lyanga           ###   ########.fr       */
+/*   Updated: 2026/08/08 15:16:45 by lyanga           ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft_ext.h"
+#include <stdlib.h>
+#include <string.h>
 
 static int resize_data(t_strbuf *sb, size_t new_len)
 {
@@ -24,7 +26,6 @@ static int resize_data(t_strbuf *sb, size_t new_len)
 	char *s = malloc(sizeof(char) * new_cap);
 	if (!s)
 		return 0;
-	s[new_cap] = '\0';
 
 	if (sb->data != NULL)
 	{
@@ -70,7 +71,7 @@ int         ft_sb_append(t_strbuf *sb, const char *s)
 {
 	if (!sb || sb == NULL)
 		return 0;
-	if (!s || *s == NULL) // nothing to append to, technically a success?
+	if (!s || *s == '\0') // nothing to append to, technically a success?
 		return 1;
 	size_t s_len = strlen(s);
 	size_t new_len = sb->len + s_len;
@@ -86,7 +87,7 @@ int         ft_sb_appendn(t_strbuf *sb, const char *s, size_t n)
 {
 	if (!sb || sb == NULL)
 		return 0;
-	if (!s || *s == NULL)
+	if (!s || n == 0)
 		return 1;
 	size_t new_len = sb->len + n;
 	if (!resize_data(sb, new_len))

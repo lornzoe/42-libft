@@ -38,7 +38,7 @@ DIR_PRINTF	=	ft_printf/
 DIR_GNL		=	ft_gnl/
 
 # tell make to look here for the respective source files
-vpath %.c $(DIR_LIBFT):$(DIR_PRINTF):$(DIR_GNL)
+vpath %.c $(DIR_LIBFT):$(DIR_PRINTF):$(DIR_GNL):$(DIR_LIBFTEX)
 
 # source files
 LIBFT_SRCS	=	ft_isalpha.c ft_isdigit.c ft_isalnum.c ft_isascii.c ft_isprint.c \
@@ -69,9 +69,13 @@ GNL_SRCS	=	ft_gnl.c ft_gnl_mandatory.c
 SRCS_GNL	=	$(addprefix $(DIR_GNL), $(GNL_SRCS))
 OBJS_GNL	=	$(addprefix $(DIR_OBJS), $(GNL_SRCS:.c=.o))
 
+LIBFTEX_SRCS	=	ft_strbuf.c
+SRCS_LIBFTEX	=	$(addprefix $(DIR_LIBFTEX), $(LIBFTEX_SRCS))
+OBJS_LIBFTEX	=	$(addprefix $(DIR_OBJS), $(LIBFTEX_SRCS:.c=.o))
 
-SRCS    =   $(SRCS_LIBFT) $(SRCS_PRINTF) $(SRCS_GNL)
-OBJS    =   $(OBJS_LIBFT) $(OBJS_PRINTF) $(OBJS_GNL)
+
+SRCS    =   $(SRCS_LIBFT) $(SRCS_PRINTF) $(SRCS_GNL) $(SRCS_LIBFTEX)
+OBJS    =   $(OBJS_LIBFT) $(OBJS_PRINTF) $(OBJS_GNL) $(OBJS_LIBFTEX)
 				
 .PHONY: all clean fclean re bonus
 
@@ -96,6 +100,12 @@ $(OBJS_PRINTF): $(DIR_OBJS)%.o: $(DIR_PRINTF)%.c
 
 # Rule for ft_gnl object files
 $(OBJS_GNL): $(DIR_OBJS)%.o: $(DIR_GNL)%.c
+	@mkdir -p $(@D)
+	@echo "Compiling $<..."
+	@$(CC) $(CFLAGS) -I $(DIR_HEADERS) -c $< -o $@
+
+# Rule for libft_ext object files
+$(OBJS_LIBFTEX): $(DIR_OBJS)%.o: $(DIR_LIBFTEX)%.c
 	@mkdir -p $(@D)
 	@echo "Compiling $<..."
 	@$(CC) $(CFLAGS) -I $(DIR_HEADERS) -c $< -o $@
